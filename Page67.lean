@@ -1,0 +1,43 @@
+import Plans
+namespace PowerEight.Fan.Lane.Shore.Scan
+set_option maxHeartbeats 16000000
+set_option maxRecDepth 8192
+set_option exponentiation.threshold 16000000
+set_option Elab.async false
+theorem row989_3264 : Covers p201579995070464 989 3264 96 := part (by decide +kernel)
+theorem row989_3360 : Covers p201579995070464 989 3360 96 := part (by decide +kernel)
+theorem row989_3456 : Covers p201579995070464 989 3456 96 := part (by decide +kernel)
+theorem row989_3552 : Covers p201579995070464 989 3552 96 := part (by decide +kernel)
+theorem row989_3648 : Covers p201579995070464 989 3648 96 := part (by decide +kernel)
+theorem row989_3744 : Covers p201579995070464 989 3744 96 := part (by decide +kernel)
+theorem row989_3840 : Covers p201579995070464 989 3840 96 := part (by decide +kernel)
+theorem row989_3936 : Covers p201579995070464 989 3936 96 := part (by decide +kernel)
+theorem row989_4032 : Covers p201579995070464 989 4032 96 := part (by decide +kernel)
+theorem row989_4128 : Covers p201579995070464 989 4128 96 := part (by decide +kernel)
+theorem row989_4224 : Covers p201579995070464 989 4224 96 := part (by decide +kernel)
+theorem row989_4320 : Covers p201579995070464 989 4320 96 := part (by decide +kernel)
+theorem row989_4416 : Covers p201579995070464 989 4416 96 := part (by decide +kernel)
+theorem row989_4512 : Covers p201579995070464 989 4512 96 := part (by decide +kernel)
+theorem row989_4608 : Covers p201579995070464 989 4608 96 := part (by decide +kernel)
+theorem row989_4704 : Covers p201579995070464 989 4704 48 := part (by decide +kernel)
+theorem row409_0 : Covers p73300775185066 409 0 96 := part (by decide +kernel)
+theorem row409_96 : Covers p73300775185066 409 96 96 := part (by decide +kernel)
+theorem row409_192 : Covers p73300775185066 409 192 96 := part (by decide +kernel)
+theorem row409_288 : Covers p73300775185066 409 288 96 := part (by decide +kernel)
+theorem row409_384 : Covers p73300775185066 409 384 96 := part (by decide +kernel)
+theorem row409_480 : Covers p73300775185066 409 480 96 := part (by decide +kernel)
+theorem row409_576 : Covers p73300775185066 409 576 96 := part (by decide +kernel)
+theorem row409_672 : Covers p73300775185066 409 672 96 := part (by decide +kernel)
+theorem row409_768 : Covers p73300775185066 409 768 96 := part (by decide +kernel)
+theorem row409_864 : Covers p73300775185066 409 864 96 := part (by decide +kernel)
+theorem row409_960 : Covers p73300775185066 409 960 96 := part (by decide +kernel)
+theorem row409_1056 : Covers p73300775185066 409 1056 96 := part (by decide +kernel)
+theorem row409_1152 : Covers p73300775185066 409 1152 96 := part (by decide +kernel)
+theorem row409_1248 : Covers p73300775185066 409 1248 96 := part (by decide +kernel)
+theorem row409_1344 : Covers p73300775185066 409 1344 96 := part (by decide +kernel)
+theorem row409_1440 : Covers p73300775185066 409 1440 96 := part (by decide +kernel)
+theorem row409_1536 : Covers p73300775185066 409 1536 96 := part (by decide +kernel)
+theorem row409_1632 : Covers p73300775185066 409 1632 96 := part (by decide +kernel)
+theorem row409_1728 : Covers p73300775185066 409 1728 96 := part (by decide +kernel)
+theorem row409_1824 : Covers p73300775185066 409 1824 96 := part (by decide +kernel)
+end PowerEight.Fan.Lane.Shore.Scan
